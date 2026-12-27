@@ -1,3 +1,3 @@
 # sbcyouth2026
 
-Youth camp packing checklist. Ticks are saved in the visitor's own browser.
+Youth camp info page. Details load from a Google Sheet; ticks are saved in the visitor's own browser.
