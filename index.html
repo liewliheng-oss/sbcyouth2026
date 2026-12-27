@@ -1,42 +1,86 @@
-<!DOCTYPE html><html lang=en><meta charset=utf-8><title>SBC Youth Camp 2026</title><meta name=robots content=noindex><meta name=theme-color content="#0b0a26"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap"><style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.5 Outfit,Arial,sans-serif;color:#f1eeff;background:#0b0a26}a{color:#5ff0f7;overflow-wrap:anywhere}
-header{text-align:center;background:#050418}header img{display:block;width:100%;max-width:1200px;margin:auto}header p{margin:0;padding:12px 16px 4px;font-size:18px}h1{margin:0;font-size:min(9vw,56px);padding:24px 12px 0}
-#n{display:inline-block;background:#ffd25e;color:#15104a;font-weight:700;padding:5px 16px;border-radius:99px;margin:6px 0 16px}#n[hidden]{display:none}
-nav{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;padding:10px max(16px,calc(50% - 550px));background:#0b0a26;border-bottom:1px solid #3a2f9a}
-button{font:inherit;font-size:16px;font-weight:700;flex:none;min-height:44px;padding:6px 16px;border-radius:99px;border:2px solid #5ff0f7;background:none;color:#5ff0f7;cursor:pointer}
-section{padding:28px max(18px,calc(50% - 550px));scroll-margin-top:64px}h2{font-size:27px;line-height:1.15;margin:0 0 12px}h3{margin:0 0 8px;font-size:20px;color:#5ff0f7}
-.y{background:#ffd25e;color:#15104a}.y a{color:#15104a}.d{background:#1d1562}
-ul,ol{margin:0;padding-left:1.3em}li{margin:7px 0}label{display:flex;gap:12px;padding:8px 0;cursor:pointer}input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:#e04bff}input:checked+span{opacity:.55;text-decoration:line-through}
-.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.c{background:#18124f;border:2px solid #6a3fe0;border-radius:16px;padding:16px}.now{border-color:#ffd25e}
-.r{display:grid;grid-template-columns:76px 1fr;gap:8px;padding:6px 8px;margin:0 -8px;border-radius:8px;font-size:16px}.h{background:#ffd25e;color:#15104a;font-weight:700}.p{margin:16px 0 0}.k{margin:0 0 12px;font-weight:700;color:#ffd25e}
-</style><header><h1 id=t hidden>CTRL + ALT + LIVE</h1><img src="hero.jpg" alt="Ctrl + Alt + Live" onerror="this.remove();document.getElementById('t').hidden=false">
-<p>&#26862;&#23751;&#26106;&#28024;&#20449;&#25945;&#20250;&#38738;&#23569;&#24180;&#33829;<br>Sembawang Baptist Church Youth Camp<br>Holiday Inn Resort Batam, 29 Dec 2026 to 1 Jan 2027</p><b id=n hidden></b></header><nav id=v></nav>
-<main id=m><section class=y><h2>Loading&hellip;</h2><p>Meet Tue 29 Dec, 9:30am, Singapore Cruise Centre L1, Sindo Ferry counter.<p id=f></p></section></main>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SBC Youth Camp 2026</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050418"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.5 Outfit,system-ui,"Noto Sans SC",sans-serif;color:#f1eeff;background:#0b0a26;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+a{color:#5ff0f7;overflow-wrap:anywhere}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ffd25e;outline-offset:2px}
+header{background:#050418;text-align:center;padding-bottom:14px}header img{display:block;width:100%;max-width:640px;margin:auto}header p{margin:0;padding:4px 16px 0;line-height:1.4}h1{margin:0;padding:6px 16px 0;font-size:21px;line-height:1.3}
+main{max-width:1000px;margin:auto;padding:0 16px}
+#next{background:#ffd25e;color:#15104a;border-radius:16px;padding:14px 18px;margin:0 0 16px}#next b{display:block;font-size:20px;line-height:1.3}#next a{color:#15104a}#next ul{margin:8px 0 0;padding:8px 0 0 1.2em;border-top:1px solid #15104a55}#next li{margin:4px 0}
+#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#tiles a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 4px;background:#18124f;border-radius:14px;color:#f1eeff;font-size:15px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none}#tiles a:hover{background:#2a1f80}
+svg{width:26px;height:26px;fill:none;stroke:#5ff0f7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+section{padding:36px 0 0;scroll-margin-top:0}h2{font-size:26px;line-height:1.2;margin:0 0 12px}h3{margin:0 0 6px;font-size:19px;color:#5ff0f7}
+ul,ol{margin:0;padding-left:1.3em}li{margin:7px 0}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));align-items:start}.c{background:#18124f;border-radius:14px;padding:14px 16px}
+label{display:flex;gap:12px;padding:9px 0;cursor:pointer}input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:#e04bff}input:checked+span{opacity:.6;text-decoration:line-through}.hide label:has(input:checked){display:none}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary i{font-style:normal;color:#cfc8ff;font-size:16px;white-space:nowrap}summary i:after{content:" +";color:#5ff0f7;font-weight:700}details[open]>summary i:after{content:" \2212"}details.full summary i{color:#ffd25e}
+.bar{display:flex;align-items:center;gap:12px;margin:0 0 12px;flex-wrap:wrap}.bar b{color:#ffd25e}.bar progress{flex:1 1 90px;height:10px;accent-color:#ffd25e}
+button,.btn{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid #5ff0f7;background:none;color:#5ff0f7;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;flex:none;white-space:nowrap}.main{background:#ffd25e;border-color:#ffd25e;color:#15104a}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}.tabs button{justify-content:center;padding:6px 2px;line-height:1.2;border-radius:14px;flex-direction:column;font-size:16px}.tabs [aria-pressed=true]{background:#5ff0f7;color:#0b0a26}
+.day{display:none}.day.on{display:block}.r{display:grid;grid-template-columns:78px 1fr;gap:8px;padding:7px 8px;margin:0 -8px;border-radius:8px}.r span:first-child{color:#cfc8ff}.h{background:#ffd25e;color:#15104a;font-weight:700}.r.h span:first-child{color:#15104a}.up{box-shadow:0 0 0 2px #5ff0f7}
+.ic{background:#ffd25e;color:#15104a;border-radius:6px;font-size:14px;font-weight:700;padding:1px 6px}.note{color:#cfc8ff;margin:12px 0 0}.call{display:flex;justify-content:space-between;align-items:center;gap:12px}
+iframe{display:block;width:100%;max-width:640px;aspect-ratio:16/9;border:0;border-radius:14px;background:#000;margin:14px 0 0}
+#dock{position:fixed;z-index:5;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#050418;border-top:1px solid #3a2f9a;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+#dock a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:12px;color:#cfc8ff;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none}#dock svg{stroke:currentColor;width:24px;height:24px}#dock .on{color:#15104a;background:#ffd25e}
+@media(min-width:900px){body{padding-bottom:40px}#dock{position:sticky;top:0;bottom:auto;grid-template-columns:repeat(5,150px);justify-content:center;border:0;border-bottom:1px solid #3a2f9a;margin-bottom:18px}#dock a{flex-direction:row;justify-content:center;font-size:16px;gap:8px}section{scroll-margin-top:52px}#tiles{grid-template-columns:repeat(8,1fr)}.tabs{display:none}.day{display:block}#sch .g{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header id="top"><img src="hero.jpg" width="1600" height="900" style="height:auto" alt="Ctrl + Alt + Live"><h1>SBC Youth Camp 青少年营</h1><p>Holiday Inn Resort Batam<br>29 Dec 2026 to 1 Jan 2027</p></header>
+<nav id="dock" aria-label="Main"></nav>
+<main><div id="next"><b>Loading&hellip;</b><span id="f">Meet Tue 29 Dec, 9:30am, Singapore Cruise Centre L1, Sindo Ferry counter.</span></div><nav id="tiles" aria-label="Sections"></nav><div id="m"></div></main>
 <script>
-var S='1LNwOK5VKZHJ0FV96Fci5bRztbBlakonu5aPv_lPf1J0',M=document.getElementById('m'),K='camp',T='campticks';
-var P={Day:'1jw2oWCp9QDGdcUugfzDe7x7DcO0kbvew',Packing:'1UHIVDXWD8pk6bmiuFNSo3axSss5DBNOv',Route:'1JeCk_zOdrIXTIyT2XX8rOrIOw0iZe3Ku'};
+// All camp details come from the Google Sheet. Ticks stay in this browser.
+var S='1LNwOK5VKZHJ0FV96Fci5bRztbBlakonu5aPv_lPf1J0',K='camp',T='campticks',M=document.getElementById('m');
+var PIC={day:'1jw2oWCp9QDGdcUugfzDe7x7DcO0kbvew',pack:'1UHIVDXWD8pk6bmiuFNSo3axSss5DBNOv',route:'1JeCk_zOdrIXTIyT2XX8rOrIOw0iZe3Ku'};
+var I={home:'M4 11l8-7 8 7v9H4z',go:'M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9',card:'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',pack:'M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2',way:'M12 21s7-6.500 7-12a7 7 0 1 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',sch:'M4 6h16v15H4zM4 11h16M8 3v5M16 3v5',room:'M3 19V6M3 16h18v3M21 16v-3a3 3 0 0 0-3-3H3',call:'M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z',info:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8v.01'};
+function ico(k){return'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(I[k]||I.info)+'"/></svg>'}
 function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function esc(s){return s.replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
-function rich(s){return esc(s).replace(/https:\/\/[^\s&]+[^\s&.,)]/g,function(u){return'<a target=_blank rel=noopener href="'+u+'">'+u.slice(8)+'</a>'}).replace(/\+\d[\d ]{7,}\d/g,function(t){return'<a target=_top style="white-space:nowrap" href="tel:'+t.replace(/ /g,'')+'">'+t+'</a>'})}
+function rich(s){return esc(s).replace(/https:\/\/[^\s&]+[^\s&.,)]/g,function(u){return'<a target="_blank" rel="noopener" href="'+u+'">'+u.slice(8)+'</a>'}).replace(/\+\d[\d ]{7,}\d/g,function(t){return'<a style="white-space:nowrap" href="tel:'+t.replace(/ /g,'')+'">'+t+'</a>'})}
 function cut(x){var i=x.indexOf('|');return i<0?['',x]:[x.slice(0,i).trim(),x.slice(i+1).trim()]}
-function pic(w,t){return'<p class=p><a target=_blank rel=noopener href="https://drive.google.com/file/d/'+P[w]+'/view">'+t+'</a></p>'}
-function draw(rows){var o=[],by={},h='',t=get(T,[]),nav='',N=new Date();
-function tick(x,l){return'<label><input type=checkbox data-k="'+esc(x)+'"'+(t.indexOf(x)>=0?' checked':'')+'><span>'+rich(l)+'</span></label>'}
-rows.forEach(function(r){var k=/^Day /.test(r[0])?'Camp schedule':r[0];if(!r[0]||!r[1])return;if(!by[k]){by[k]=[];o.push(k)}by[k].push(r)});
-o.forEach(function(k,n){var L=by[k],b='',q={},z=[],c=/^Latest/.test(k)?'y':/^(Who|Leave|Good|Getting)/.test(k)?'d':'',w=k.replace(/[^ -~]/g,'').trim();
-if(k=='Camp schedule'||/^Packing/.test(k)){var day=k[0]=='C';L.forEach(function(r){var a=cut(r[1]),g=day?r[0]:a[0];if(!q[g]){q[g]=[];z.push(g)}q[g].push(day?a:r[1])});
-b='<div class=g>'+z.map(function(g){var e=/(\d+) (Dec|Jan)/.exec(g),on=day&&e&&+e[1]==N.getDate()&&(e[2]=='Dec')==(N.getMonth()==11);return'<div class="c'+(on?' now':'')+'"><h3>'+esc(g)+(on?' (today)':'')+'</h3>'+q[g].map(function(a){if(!day)return tick(a,cut(a)[1]);var s=a[1][0]=='*';return'<div class="r'+(s?' h':'')+'"><span>'+esc(a[0])+'</span><span>'+rich(s?a[1].slice(1):a[1])+'</span></div>'}).join('')+'</div>'}).join('')+'</div>'+(day?pic('Day','Open the timetable picture to save it'):pic('Packing','Open the packing list picture to save it'));if(day)k+=' \u8425\u4f1a\u65f6\u95f4\u8868'}
-else if(/^Before/.test(k))b=L.map(function(r){return tick(r[1],r[1])}).join('');
-else{var l=/^(Getting|Arrival)/.test(k)?'ol':'ul';b='<'+l+'>'+L.map(function(r){return'<li>'+rich(r[1])+'</li>'}).join('')+'</'+l+'>'+(/^Getting/.test(k)?'<p class=p><iframe title="Route video" style="display:block;width:100%;max-width:720px;aspect-ratio:16/9;border:0;border-radius:12px;background:#000" allow="autoplay;fullscreen" allowfullscreen loading=lazy src="https://drive.google.com/file/d/'+P.Route+'/preview"></iframe></p>'+pic('Route','Video not playing? Open it here'):'')}
-h+='<section id=s'+n+' class="'+c+'"><h2>'+esc(k)+'</h2>'+(/type=checkbox/.test(b)?'<p class=k></p>':'')+b+'</section>';if(n)nav+='<button data-s=s'+n+'>'+esc(w)+'</button>'});
-M.innerHTML=h;document.getElementById('v').innerHTML=nav;cnt()}
-function cnt(){[].forEach.call(document.querySelectorAll('.k'),function(e){var q=e.parentNode;e.textContent=q.querySelectorAll('input:checked').length+' of '+q.querySelectorAll('input').length+' ticked. Your ticks save on this phone.'})}
-document.getElementById('v').onclick=function(e){var s=e.target.dataset.s;if(s)document.getElementById(s).scrollIntoView({behavior:'smooth'})};
-M.onchange=function(){cnt();put(T,[].filter.call(M.querySelectorAll('input'),function(i){return i.checked}).map(function(i){return i.dataset.k}))};
+function file(k,t){return'<a target="_blank" rel="noopener" href="https://drive.google.com/file/d/'+PIC[k]+'/view">'+t+'</a>'}
+function list(L,t){return'<'+t+'>'+L.map(function(x){return'<li>'+rich(x)+'</li>'}).join('')+'</'+t+'>'}
+function group(L){var o=[],q={};L.forEach(function(x){var a=cut(x);if(!q[a[0]]){q[a[0]]=[];o.push(a[0])}q[a[0]].push(x)});return o.map(function(k){return[k,q[k]]})}
+var sched=[];
+function draw(rows){var by={},rest=[],ticks=get(T,[]),wide=innerWidth>=900,out=[],days=[];
+function tick(x,l){return'<label><input type="checkbox" data-k="'+esc(x)+'"'+(ticks.indexOf(x)>=0?' checked':'')+'><span>'+rich(l)+'</span></label>'}
+function add(id,tile,title,html){out.push([id,tile]);return'<section id="'+id+'"><h2>'+esc(title)+'</h2>'+html+'</section>'}
+rows.forEach(function(r){if(!r[0]||!r[1])return;var k=(/^(Latest|Getting|Who|Before|Arrival|Room|Day|Packing|Leave|Camp rules|Good)/.exec(r[0])||[])[1];
+if(k=='Day'){if(!days.length||days[days.length-1][0]!=r[0])days.push([r[0],[]]);days[days.length-1][1].push(cut(r[1]))}
+else if(k)(by[k]=by[k]||{t:r[0],L:[]}).L.push(r[1]);
+else{if(!rest.length||rest[rest.length-1].t!=r[0])rest.push({t:r[0],L:[]});rest[rest.length-1].L.push(r[1])}});
+var h='',bar='<div class="bar"><b class="n"></b><progress aria-label="Ticked"></progress><button class="only" aria-pressed="false">Hide ticked</button></div>';
+if(by.Before)h+=add('go','To do',by.Before.t,bar+'<div class="c">'+by.Before.L.map(function(x){return tick(x,x)}).join('')+'</div>');
+if(by.Arrival)h+=add('card','Arrival card',by.Arrival.t,'<p style="margin:0 0 12px"><a class="btn main" target="_blank" rel="noopener" href="https://allindonesia.imigrasi.go.id">Open the form (free)</a></p>'+list(by.Arrival.L,'ol'));
+if(by.Packing)h+=add('pack','Packing',by.Packing.t,bar+'<div class="g">'+group(by.Packing.L).map(function(g,i){return'<details class="c cat"'+(wide||!i?' open':'')+'><summary>'+esc(g[0])+'<i></i></summary>'+g[1].map(function(x){return tick(x,cut(x)[1])}).join('')+'</details>'}).join('')+(by.Leave?'<details class="c"'+(wide?' open':'')+'><summary>'+esc(by.Leave.t)+'<i></i></summary>'+list(by.Leave.L,'ul')+'</details>':'')+'</div><p class="note">'+file('pack','Save as a picture')+'</p>');
+if(by.Getting)h+=add('way','Getting there',by.Getting.t,list(by.Getting.L,'ol')+'<iframe title="Walking route video" allow="autoplay;fullscreen" allowfullscreen loading="lazy" src="https://drive.google.com/file/d/'+PIC.route+'/preview"></iframe><p class="note">'+file('route','Video not playing? Open it here')+'</p>');
+sched=[];if(days.length){days.forEach(function(d,i){var m=/(\d+) (Dec|Jan)/.exec(d[0]),y=m&&m[2]=='Jan'?2027:2026,last=-1,plus=0;d[1].forEach(function(a,j){var t=/(\d+):(\d+)(am|pm)/.exec(a[0]);if(!m||!t)return;var n=(+t[1]%12+(t[3]=='pm'?12:0))*60+ +t[2];if(n<last)plus=1;last=n;sched.push({d:new Date(y,m[2]=='Jan'?0:11,+m[1]+plus,0,n),x:a[1].replace(/^\*/,''),w:d[0].replace(/^.*: /,''),t:a[0],id:'r'+i+'_'+j,day:i})})});
+h+=add('sch','Schedule','Schedule \u65f6\u95f4\u8868','<div class="tabs">'+days.map(function(d,i){var p=d[0].split(': ');return'<button data-d="'+i+'">'+esc(p[1]?p[1].split(' ')[0]:p[0])+'<span>'+esc(p[1]?p[1].split(' ').slice(1).join(' '):'')+'</span></button>'}).join('')+'</div><div class="g">'+days.map(function(d,i){return'<div class="c day" data-d="'+i+'"><h3>'+esc(d[0])+'</h3>'+d[1].map(function(a,j){var s=a[1][0]=='*';return'<div id="r'+i+'_'+j+'" class="r'+(s?' h':'')+'"><span>'+esc(a[0])+'</span><span>'+rich(s?a[1].slice(1):a[1])+'</span></div>'}).join('')+'</div>'}).join('')+'</div><p class="note">'+file('day','Save as a picture')+'</p>')}
+if(by.Room){var notes=[];h+=add('room','Rooms',by.Room.t,'<div class="g" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,155px),1fr));align-items:stretch">'+by.Room.L.map(function(x){var a=/^(Group \d+): (.+)$/.exec(x);if(!a){notes.push(x);return''}return'<div class="c"><h3>'+esc(a[1])+'</h3>'+a[2].split(', ').map(function(n){return'<div>'+esc(n).replace(/ \(IC\)$/,' <span class="ic">IC</span>')+'</div>'}).join('')+'</div>'}).join('')+'</div>'+notes.map(function(x){return'<p class="note">'+rich(x)+'</p>'}).join(''))}
+if(by.Who)h+=add('call','Contacts',by.Who.t,'<div class="g">'+by.Who.L.map(function(x){var a=/^(.+?): (\+[\d ]+)$/.exec(x),b=/^Hotel address: (.+)$/.exec(x);
+if(a)return'<div class="c call"><span><b>'+esc(a[1])+'</b><br>'+a[2]+'</span><a class="btn main" href="tel:'+a[2].replace(/ /g,'')+'" aria-label="Call '+esc(a[1])+'">Call</a></div>';
+if(b)return'<div class="c call"><span><b>Hotel address</b><br>'+esc(b[1])+'</span><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(b[1])+'">Map</a></div>';return'<div class="c">'+rich(x)+'</div>'}).join('')+'</div>');
+var info=[by['Camp rules'],by.Good].concat(rest).filter(Boolean);
+if(info.length)h+=add('info','Rules & info','Rules & info \u8425\u4f1a\u987b\u77e5','<div class="g">'+info.map(function(b){return'<div class="c"><h3>'+esc(b.t)+'</h3>'+list(b.L,'ul')+'</div>'}).join('')+'</div>');
+M.innerHTML=h;document.getElementById('tiles').innerHTML=out.map(function(o){return'<a href="#'+o[0]+'">'+ico(o[0])+esc(o[1])+'</a>'}).join('');
+document.getElementById('dock').innerHTML=[['top','Home','home'],['pack','Packing'],['sch','Schedule'],['room','Rooms'],['call','Contacts']].map(function(o){return'<a href="#'+o[0]+'">'+ico(o[2]||o[0])+o[1]+'</a>'}).join('');
+news=by.Latest?by.Latest.L:[];now(1);count();spy();if(location.hash&&!moved){var e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()}}
+var news=[],moved=0;addEventListener('scroll',function(){moved=1;spy()},{passive:true});
+function now(first){var N=new Date(),i=0;while(i<sched.length&&sched[i].d<=N)i++;var n=sched[i],p=sched[i-1],b=document.getElementById('next'),d=Math.round((new Date(2026,11,29)-new Date(N.getFullYear(),N.getMonth(),N.getDate()))/864e5);
+b.innerHTML=(d>0?(d==1?'We leave tomorrow!':d+' days to go')+' \u00b7 ':'')+(n?(d<=0&&p&&N-p.d<144e5?'Now: '+esc(p.x)+'<br>':'')+'Next up<b>'+esc(n.w+', '+(n.t=='12:00am'?'midnight':n.t))+'</b>'+esc(n.x):'<b>See you next time!</b>Thanks for coming to camp.')+(news.length&&n?list(news,'ul'):'');
+[].forEach.call(document.querySelectorAll('.up'),function(e){e.classList.remove('up')});if(n&&d<=0)document.getElementById(n.id).classList.add('up');if(first)day(n?n.day:0)}
+setInterval(function(){if(sched.length)now()},60000);
+function day(i){[].forEach.call(document.querySelectorAll('.day'),function(e){e.classList.toggle('on',e.dataset.d==i)});[].forEach.call(document.querySelectorAll('.tabs button'),function(e){e.setAttribute('aria-pressed',e.dataset.d==i)})}
+function count(){['go','pack'].forEach(function(k){var s=document.getElementById(k);if(!s)return;var a=s.querySelectorAll('input').length,c=s.querySelectorAll('input:checked').length,p=s.querySelector('progress');s.querySelector('.n').textContent=c==a?'All done!':c+' of '+a+' done';p.max=a;p.value=c});
+[].forEach.call(document.querySelectorAll('.cat'),function(s){var a=s.querySelectorAll('input').length,c=s.querySelectorAll('input:checked').length;s.classList.toggle('full',a==c);s.querySelector('i').textContent=c+'/'+a})}
+function spy(){var cur='top';[].forEach.call(document.querySelectorAll('section'),function(s){if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4&&scrollY>0)cur='info';[].forEach.call(document.querySelectorAll('#dock a'),function(a){var on=a.hash=='#'+cur;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+M.addEventListener('change',function(e){var k=e.target.dataset.k;if(!k)return;var t=get(T,[]).filter(function(x){return x!=k});if(e.target.checked)t.push(k);put(T,t);count()});
+M.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.d)day(b.dataset.d);else{var on=b.closest('section').classList.toggle('hide');b.setAttribute('aria-pressed',on);b.textContent=on?'Show all':'Hide ticked'}});
 var old=get(K,0);if(old)draw(old);
 window.camp=function(j){var r=j.table.rows.map(function(x){return x.c.map(function(c){return c&&c.v!=null?String(c.v):''})}).filter(function(x){return x[0]!='Section'});if(r.length&&JSON.stringify(r)!=JSON.stringify(old)){put(K,r);draw(r)}};
 var s=document.createElement('script');s.src='https://docs.google.com/spreadsheets/d/'+S+'/gviz/tq?headers=1&tqx=responseHandler:camp&t='+Date.now();s.onerror=function(){var f=document.getElementById('f');if(f)f.textContent='No connection. Please check your internet and refresh.'};document.body.appendChild(s);
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
-var d=Math.ceil((new Date(2026,11,29)-new Date())/864e5),n=document.getElementById('n');if(d>=0){n.hidden=false;n.textContent=d>1?d+' days to go':d?'We leave tomorrow!':'We leave today!'}
-</script></html>
+</script></body></html>
