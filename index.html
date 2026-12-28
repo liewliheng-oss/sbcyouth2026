@@ -100,14 +100,14 @@ var s=document.createElement('script');s.src='https://docs.google.com/spreadshee
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 </script>
 <script>
-// Countdown splash: once per phone, home page only, gone after 9:30am 29 Dec (Singapore time).
+// Countdown splash: once per tab, home page only, gone after 9:30am 29 Dec (Singapore time).
 (function(){var d=document.getElementById('cd'),end=Date.UTC(2026,11,29,1,30),seen=0,iv;
-try{seen=localStorage.getItem('campcd2')}catch(e){}
+try{seen=sessionStorage.getItem('campcd')}catch(e){}
 if(seen||(location.hash&&location.hash!='#top')||Date.now()>=end)return;
 var n=d.querySelectorAll('.t b');
 function tick(){var s=Math.ceil((end-Date.now())/1000);if(s<=0){shut();return}
 [Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach(function(v,i){n[i].textContent=(v<10?'0':'')+v})}
-function done(){clearInterval(iv);try{localStorage.setItem('campcd2','1')}catch(e){}}
+function done(){clearInterval(iv);try{sessionStorage.setItem('campcd','1')}catch(e){}}
 function shut(){if(d.close)d.close();else{d.removeAttribute('open');done()}}
 d.addEventListener('close',done);
 d.querySelector('.main').onclick=function(){shut();moved=0;location.hash='pack'};
