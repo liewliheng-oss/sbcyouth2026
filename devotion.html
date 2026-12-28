@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Devotions 灵修 | SBC Youth Camp 2026</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050418"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.5 Outfit,system-ui,"Noto Sans SC",sans-serif;color:#f1eeff;background:#0b0a26;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+a{color:#5ff0f7;overflow-wrap:anywhere}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ffd25e;outline-offset:2px}
+header{background:#050418;padding:10px 0 18px}header div,main{max-width:720px;margin:auto;padding:0 16px}header a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}h1{margin:2px 0 0;font-size:28px;line-height:1.2}header p{margin:4px 0 0;color:#cfc8ff}main{padding-top:18px}
+h3{font-size:19px;line-height:1.35;color:#5ff0f7}.c{background:#18124f;border-radius:14px;padding:14px 16px;scroll-margin-top:12px}.note{color:#cfc8ff;margin:12px 0 0}
+button,.btn{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid #5ff0f7;background:none;color:#5ff0f7;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;flex:none;white-space:nowrap}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary i{font-style:normal;color:#cfc8ff;font-size:16px;white-space:nowrap}summary i:after{content:" +";color:#5ff0f7;font-weight:700}details[open]>summary i:after{content:" \2212"}
+#devbox .c{margin:0 0 12px}#devbox small{color:#cfc8ff;font-size:15px;font-weight:400}#devbox h3{margin:22px 0 6px}#devbox blockquote{margin:14px 0;padding:12px 14px;border-radius:12px;background:#0b0a26}#devbox blockquote h3{margin:0}#devbox blockquote p{margin:8px 0 0}#devbox sup{color:#ffd25e;font-weight:700}#devbox .q{margin:14px 0 6px}#devbox .l{display:block}#devbox .l+.l{margin-top:6px}#devbox small .l+.l,#devbox h3 .l+.l{margin-top:0}.lang{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.lang button{padding:8px 15px}.lang [aria-pressed=true]{background:#5ff0f7;color:#0b0a26}
+textarea,input[type=text]{font:inherit;color:#f1eeff;background:#0b0a26;border:1px solid #7a6fe0;border-radius:10px;padding:8px 10px}textarea{display:block;width:100%;resize:vertical;field-sizing:content;min-height:68px}input[type=text]{width:150px;height:44px;margin:2px 0}input[type=text].sm{width:64px}textarea::placeholder{color:#a79fe0}textarea:focus-visible{outline:3px solid #ffd25e;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div><a href="./">&larr;&nbsp;Camp site 营会主页</a><h1>Devotions 灵修</h1><p>Manna Recharge, 10pm</p></div></header>
+<main id="devbox"></main>
+<script>
+function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
+// Devotions, participant's version only (this site is public; leader notes stay in Drive). {} = a space to fill in.
+var DEV=[{when:['Tue 29 Dec, 10pm','12月29日（二）晚上10点'],
+en:{t:'Whose Voice Are You Listening To?',ref:'1 Kings 19:11–13 (ESV)',
+start:'When you wake up, what do you want to check first—your notifications, messages from friends, or something else?',
+ctx:'After witnessing God’s power on Mount Carmel, Elijah fled from Jezebel’s threat. Exhausted and afraid, he received food and rest from God before reaching Mount Horeb (19:1–10).',
+v:[[11,'And he said, “Go out and stand on the mount before the LORD.” And behold, the LORD passed by, and a great and strong wind tore the mountains and broke in pieces the rocks before the LORD, but the LORD was not in the wind. And after the wind an earthquake, but the LORD was not in the earthquake.'],[12,'And after the earthquake a fire, but the LORD was not in the fire. And after the fire the sound of a low whisper.'],[13,'And when Elijah heard it, he wrapped his face in his cloak and went out and stood at the entrance of the cave. And behold, there came a voice to him and said, “What are you doing here, Elijah?”']],
+q:['What happens in the passage, and in what order? What phrase is repeated?','What does Elijah do when he hears the low whisper? What does God ask him?','Why does God not reveal himself through the wind, earthquake or fire on this occasion? What does this teach us?','Given Elijah’s situation, what does God’s personal question show us about him?','On your commute, in school or CCA group chats, while gaming, or watching short videos, what tends to take up most of your attention? How can you make room for Scripture and prayer?'],
+fill:['One thing that often takes up my attention: {}','Today, at {} (time/place), I will put distractions aside and spend {} minutes reading the Bible and praying.'],
+pray:'Lord, when many voices compete for my attention, help me be still, know you through your Word, pray honestly, and obey you today. Amen.'},
+zh:{t:'谁的声音最大？',ref:'列王纪上 19:11–13（和合本）',
+start:'你早上醒来时，最先想看的是什么？手机通知、朋友的消息，还是别的事情？',
+ctx:'以利亚在迦密山经历神的大能，却因耶洗别的威胁逃走。他疲惫、害怕，神赐他食物与休息，随后他来到何烈山（19:1–10）。',
+v:[[11,'耶和华说：“你出来站在山上，在我面前。”那时耶和华从那里经过，在他面前有烈风大作，崩山碎石，耶和华却不在风中；风后地震，耶和华却不在其中；'],[12,'地震后有火，耶和华也不在火中；火后有微小的声音。'],[13,'以利亚听见，就用外衣蒙上脸，出来站在洞口。有声音向他说：“以利亚啊，你在这里做什么？”']],
+q:['经文依次描写了哪些现象？哪一句话反复出现？','以利亚听见微小的声音后做了什么？神向他提出什么问题？','为什么神在这次经历中没有借烈风、地震和火向以利亚显明自己？这提醒我们什么？','结合以利亚的处境，神亲自向他发问，如何帮助我们认识神？','在上学通勤、班级或 CCA 群聊、电玩、短视频等日常生活中，什么最容易占据我的注意力？我可以怎样为读经和祷告留出空间？'],
+fill:['最容易占据我注意力的是：{}','今天我会在 {}（时间／地点），放下手机或其他干扰，用 {} 分钟读经和祷告。'],
+pray:'主啊，在许多声音争夺我注意力的时候，求你帮助我安静下来，借着你的话语认识你，诚实地向你祷告，并在今天听从你。阿们。'}},
+{when:['Wed 30 Dec, 10pm','12月30日（三）晚上10点'],
+en:{t:'Don’t Let the World Set Your Default',ref:'Romans 12:1–2 (ESV)',
+start:'A new phone has default settings. Online culture can also shape our habits. Have you ever followed the crowd without really thinking about it?',
+ctx:'In Romans 1–11, Paul explains God’s salvation and mercy in Christ. Chapter 12 begins with “therefore”: believers are called to respond to God’s grace with their whole lives.',
+v:[[1,'I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.'],[2,'Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.']],
+q:['On what basis does Paul appeal to believers? What are they called to offer?','What contrast do you notice in verse 2? What is the purpose of having our minds renewed?','Why does Paul mention God’s mercy before asking us to offer ourselves? How does a “living sacrifice” relate to everyday life?','What is the difference between conforming to the world and being transformed by a renewed mind? How can we learn to discern God’s will?','Choose one situation: (1) classmates mock someone in a school/CCA group chat; (2) you compare yourself with someone’s results or highlight reel; (3) friends ask you to play one more match late at night; (4) AI gives you a ready-to-submit assignment answer.'],
+fill:['The world’s “default response” might be: {}','A different choice I could make in light of this passage: {}','One action I will try today: {}'],
+pray:'Lord, thank you for loving us first and showing us mercy. Renew our minds so we do not simply follow the crowd. Help us make choices that please you in our studies, recreation and online lives. Amen.'},
+zh:{t:'别让世界替你设定人生',ref:'罗马书 12:1–2（和合本）',
+start:'新手机有默认设置，网络文化也会影响我们的习惯。你有没有在不知不觉中跟着大家做同一件事？',
+ctx:'保罗在罗马书前十一章讲述神在基督里的救恩和怜悯。第十二章以“所以”开始，呼召信徒以整个生命回应神的恩典。',
+v:[[1,'所以弟兄们，我以神的慈悲劝你们，将身体献上，当作活祭，是圣洁的，是神所喜悦的；你们如此事奉乃是理所当然的。'],[2,'不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。']],
+q:['保罗以什么为基础劝勉信徒？他要求信徒献上什么？','第2节有哪些对比？心意更新而变化的目的是什么？','为什么保罗先提神的慈悲，再提献上自己？“活祭”与我们的日常生活有什么关系？','“不要效法这个世界”与“心意更新而变化”有什么不同？我们怎样学习察验神的旨意？','任选一个情境：① 班级／CCA 群聊有人嘲笑同学；② 刷到别人的成绩或精彩生活，开始比较；③ 深夜朋友邀请再打一局；④ AI 给出可直接提交的作业答案。'],
+fill:['世界的“默认反应”可能是：{}','按照经文，我可以作的不同选择是：{}','今天我愿意尝试的一个行动：{}'],
+pray:'主啊，感谢你先爱我们、怜悯我们。求你更新我们的心思，使我们不随波逐流，在学习、娱乐和网络生活中作出你所喜悦的选择。阿们。'}}];
+var DL={en:{n:'Devotion ',s:'Starter',c:'Context',h:['Observation: what does the text say?','Interpretation: what does the text mean?','Application: how will I respond today?'],p:'Closing prayer',a:'Your answer',k:'Your answers stay on this phone only.'},
+zh:{n:'灵修 ',s:'引入',c:'背景',h:['观察｜经文说了什么？','解释｜经文是什么意思？','应用｜今天我如何回应？'],p:'回应祷告',a:'写下你的回答',k:'你的回答只保存在这部手机上。'}};
+// Both languages by default: Chinese sits under each English part, with one shared answer box.
+function devHTML(open){var g=get('campdevlang','both'),G=g=='en'||g=='zh'?[g]:['en','zh'],A=get('campdev',{});if(G[1])g='both';
+function each(f,tag){return G.map(function(l){return'<'+(tag||'span class="l"')+' lang="'+(l=='zh'?'zh-Hans':'en')+'">'+f(l,DL[l])+'</'+(tag||'span')+'>'}).join('')}
+function box(k,label){return'<textarea rows="2" data-a="'+k+'" aria-label="'+esc(label)+'" placeholder="'+G.map(function(l){return DL[l].a}).join(' ')+'">'+esc(A[k]||'')+'</textarea>'}
+return'<div class="lang">'+[['both','双语 Both'],['en','English'],['zh','中文']].map(function(o){return'<button data-lang="'+o[0]+'" aria-pressed="'+(g==o[0])+'">'+o[1]+'</button>'}).join('')+'</div><div class="dv">'+DEV.map(function(d,i){var N=i+1,x=d[G[0]];
+function q(j){return'<div class="q">'+each(function(l){return'<b>'+(j+1)+'.</b> '+esc(d[l].q[j])})+'</div>'}
+function part(k,v){return'<p>'+each(function(l,L){return'<b>'+L[k]+'</b><br>'+esc(d[l][v])})+'</p>'}
+return'<details class="c" id="dev'+N+'"'+(open&&open[i]?' open':'')+'><summary><span><small>'+each(function(l,L){return L.n+N+' · '+d.when[l=='en'?0:1]})+'</small>'+each(function(l){return esc(d[l].t)})+'</span><i></i></summary>'
++part('s','start')+part('c','ctx')+'<blockquote><h3>'+each(function(l){return esc(d[l].ref)})+'</h3>'+x.v.map(function(v,m){return'<p>'+each(function(l){return'<sup>'+v[0]+'</sup> '+esc(d[l].v[m][1])})+'</p>'}).join('')+'</blockquote>'
++[0,1,2].map(function(s){return'<h3>'+each(function(l,L){return L.h[s]})+'</h3>'+(s<2?[s*2,s*2+1].map(function(j){return q(j)+box(N+'q'+(j+1),x.q[j])}).join(''):q(4)+x.fill.map(function(f,j){var P=f.split('{}'),k=N+'f'+(j+1);
+if(P.length==2&&!P[1])return'<div class="q">'+each(function(l){return esc(d[l].fill[j].replace('{}',''))})+'</div>'+box(k,P[0]);
+return'<div class="q">'+each(function(l){return l!=G[0]?esc(d[l].fill[j].replace(/\{\}/g,'____')):P.map(function(t,m){return esc(t)+(m<P.length-1?'<input type="text" data-a="'+k+'_'+m+'"'+(m?' class="sm" inputmode="numeric"':'')+' aria-label="'+(m?(l=='zh'?'分钟':'Minutes'):(l=='zh'?'时间／地点':'Time or place'))+'" value="'+esc(A[k+'_'+m]||'')+'">':'')}).join('')})+'</div>'}).join(''))}).join('')
++'<h3>'+each(function(l,L){return L.p})+'</h3><p>'+each(function(l){return esc(d[l].pray)})+'</p></details>'}).join('')+'<p class="note">'+each(function(l,L){return L.k})+'</p></div>'}
+function devOpen(id){var e=/^#dev\d$/.test(id)&&document.querySelector(id);if(e)e.open=true}
+document.addEventListener('input',function(e){var k=e.target.dataset&&e.target.dataset.a;if(!k)return;var A=get('campdev',{});if(e.target.value)A[k]=e.target.value;else delete A[k];put('campdev',A)});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-lang]');if(!b)return;
+put('campdevlang',b.dataset.lang);var w=document.getElementById('devbox');w.innerHTML=devHTML([].map.call(w.querySelectorAll('details'),function(d){return d.open}));w.querySelector('[data-lang='+b.dataset.lang+']').focus({preventScroll:true})});
+document.getElementById('devbox').innerHTML=devHTML();
+function go(){devOpen(location.hash);var e=/^#dev\d$/.test(location.hash)&&document.querySelector(location.hash);if(e)e.scrollIntoView({behavior:'instant'})}
+go();if(document.fonts)document.fonts.ready.then(function(){if(scrollY<innerHeight)go()});addEventListener('hashchange',go);
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+</script>
+</body></html>
