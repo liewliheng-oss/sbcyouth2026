@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Roll call 点名 | SBC Youth Camp 2026</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050418"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 Outfit,system-ui,"Noto Sans SC",sans-serif;color:#f1eeff;background:#0b0a26;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:2;background:#050418;padding:calc(6px + env(safe-area-inset-top)) 0 12px}header>div,main{max-width:720px;margin:auto;padding:0 16px}
+header a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:#5ff0f7}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}h1{margin:0;font-size:22px;line-height:1.2}#count{font-size:32px;font-weight:800;line-height:1.1;color:#ffd25e;white-space:nowrap}
+.bar{display:flex;gap:8px;margin-top:10px}button{font:inherit;color:inherit;cursor:pointer}
+.bar button{flex:1;font-size:15px;font-weight:700;line-height:1.2;min-height:44px;padding:4px 8px;border-radius:14px;border:2px solid #5ff0f7;background:none;color:#5ff0f7}.bar [aria-pressed=true]{background:#5ff0f7;color:#0b0a26}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd25e;outline-offset:2px}
+.note{color:#cfc8ff;margin:14px 0 0}h2{font-size:17px;color:#5ff0f7;display:flex;justify-content:space-between;margin:20px 0 6px}
+.p{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;margin:0 0 6px;padding:6px 14px;border:0;border-radius:12px;background:#18124f;text-align:left}
+.p i{flex:none;display:grid;place-items:center;width:26px;height:26px;border:2px solid #7a6fe0;border-radius:7px;font-style:normal;font-weight:800;line-height:1}
+.p.on{background:#2a1f80}.p.on i{background:#ffd25e;border-color:#ffd25e;color:#15104a}.p.away{background:none;color:#a79fe0}.p.away i{border-style:dashed}.p small{margin-left:auto;color:#cfc8ff;font-size:15px}
+</style></head><body>
+<header><div><a href="./#room">&larr;&nbsp;Camp site 营会主页</a><div class="top"><h1>Roll call 点名</h1><div id="count" aria-live="polite"></div></div>
+<div class="bar"><button id="miss">Missing only</button><button id="away">Set who’s away</button><button id="clear">Clear ticks</button></div></div></header>
+<main><p class="note" id="note"></p><div id="list"></div></main>
+<script>
+var G=[['Ps Peh','Violet','Sarah','Shavonne','Scott'],['Ps Fan','Shan Shan','Zi Ning','Zi Xuan','Zi Yi'],['Dickson','Vanessa','Nathan'],['Li Heng*','Kimi','Niki','YuRui'],['Jared*','Eddie','Jia Hao','Ian'],['Yong Yu*','Jeriah','Joash','Thaddeus'],['Verena*','Samantha','Trissie','Sophia'],['Meredith*','Emma','Zhen Shi','Elsa'],['Zhi Xuan*','Zhi Qing','Esme','Rui Qi']];
+var K='sbc-rollcall',s={on:[],away:[]},miss=false,mode=false,undo=null,$=function(i){return document.getElementById(i)};
+try{var o=JSON.parse(localStorage.getItem(K));if(o&&o.on&&o.away)s=o}catch(e){}
+function has(k,n){return s[k].indexOf(n)>=0}
+function flip(k,n){s[k]=has(k,n)?s[k].filter(function(x){return x!=n}):s[k].concat(n)}
+function draw(){var n=0,t=0,h='';G.forEach(function(g,i){var a=g.map(function(x){return x.replace('*','')}),here=a.filter(function(x){return!has('away',x)}),d=here.filter(function(x){return has('on',x)}).length;n+=d;t+=here.length;
+var v=mode?a:here.filter(function(x){return!miss||!has('on',x)});if(!v.length)return;
+h+='<h2><span>Group '+(i+1)+'</span><span>'+d+'/'+here.length+'</span></h2>'+v.map(function(x){var aw=has('away',x),c=!mode&&has('on',x);return'<button class="p'+(c?' on':'')+(aw?' away':'')+'" role="checkbox" aria-checked="'+(mode?aw:c)+'" data-n="'+x+'"><i>'+(mode?(aw?'–':''):(c?'✓':''))+'</i>'+x+'<small>'+(mode&&aw?'Away':g.indexOf(x+'*')>=0?'IC':'')+'</small></button>'}).join('')});
+$('list').innerHTML=h||'<h2>Everyone is here 全部到齐</h2>';$('count').textContent=n+' / '+t;
+$('note').textContent=mode?'Tap anyone who isn’t with the group now. They won’t be counted. Then tap Done.':'Tap a name when you see them. Ticks save on this phone only.'+(s.away.length?' '+s.away.length+' set as away.':'');
+$('miss').setAttribute('aria-pressed',miss);$('away').setAttribute('aria-pressed',mode);$('away').textContent=mode?'Done':'Set who’s away';$('clear').textContent=undo?'Undo clear':'Clear ticks';
+try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}}
+$('list').onclick=function(e){var b=e.target.closest('.p');if(!b)return;var n=b.dataset.n;undo=null;if(mode){flip('away',n);s.on=s.on.filter(function(x){return x!=n})}else flip('on',n);draw();[].forEach.call(document.querySelectorAll('.p'),function(x){if(x.dataset.n==n)x.focus({preventScroll:true})})};
+$('miss').onclick=function(){miss=!miss;mode=false;draw()};$('away').onclick=function(){mode=!mode;miss=false;draw()};
+$('clear').onclick=function(){if(undo){s.on=undo;undo=null}else if(s.on.length){undo=s.on;s.on=[]}draw()};
+draw();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+</script></body></html>
