@@ -11,12 +11,10 @@ button,.btn{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border
 summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary i{font-style:normal;color:#cfc8ff;font-size:16px;white-space:nowrap}summary i:after{content:" +";color:#5ff0f7;font-weight:700}details[open]>summary i:after{content:" \2212"}
 #devbox .c{margin:0 0 12px}#devbox small{color:#cfc8ff;font-size:15px;font-weight:400}#devbox h3{margin:22px 0 6px}#devbox blockquote{margin:14px 0;padding:12px 14px;border-radius:12px;background:#0b0a26}#devbox blockquote h3{margin:0}#devbox blockquote p{margin:8px 0 0}#devbox sup{color:#ffd25e;font-weight:700}#devbox .q{margin:14px 0 6px}#devbox .l{display:block}#devbox .l+.l{margin-top:6px}#devbox small .l+.l,#devbox h3 .l+.l{margin-top:0}.lang{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.lang button{padding:8px 15px}.lang [aria-pressed=true]{background:#5ff0f7;color:#0b0a26}
 textarea,input[type=text]{font:inherit;color:#f1eeff;background:#0b0a26;border:1px solid #7a6fe0;border-radius:10px;padding:8px 10px}textarea{display:block;width:100%;resize:vertical;field-sizing:content;min-height:68px}input[type=text]{width:150px;height:44px;margin:2px 0}input[type=text].sm{width:64px}textarea::placeholder{color:#a79fe0}textarea:focus-visible{outline:3px solid #ffd25e;outline-offset:2px}
-#groups{margin:0 0 22px}#groups h2{margin:0 0 10px;font-size:20px}#groups>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}#groups h3{margin:0 0 2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div><a href="./">&larr;&nbsp;Camp site 营会主页</a><h1>Devotions 灵修</h1><p>Mana Recharge: Wed 30 Dec, 9am and 10pm</p></div></header>
-<main><section id="groups"><h2>Devotion groups 灵修小组</h2><div><div class="c"><h3>Li Heng</h3>Joash, Jeriah, Elsa, Esme, Rui Qi, Thaddeus, Jia Hao</div><div class="c"><h3>Zhen Shi</h3>Emma, Meredith, Sophia, Ian</div><div class="c"><h3>Ps Fan (Rui Jie)</h3>Samantha, Trissie, Verena, YuRui</div><div class="c"><h3>Ps Peh</h3>Jared, Zhi Xuan, Zhi Qing, Yong Yu</div></div></section>
-<div id="devbox"></div></main>
+<main id="devbox"></main>
 <script>
 function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}

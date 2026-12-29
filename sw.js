@@ -1,5 +1,5 @@
 // Page: network first, saved copy when offline. Hero image: saved copy first.
-var C='camp20';
+var C='camp21';
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll([new Request('./',{cache:'reload'}),new Request('devotion.html',{cache:'reload'}),new Request('rollcall.html',{cache:'reload'}),'hero.jpg'])}));self.skipWaiting()});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!=C&&/^camp/.test(x)}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('fetch',function(e){var q=e.request;
