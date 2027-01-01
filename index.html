@@ -9,7 +9,7 @@ header{background:#050418;text-align:center;padding-bottom:14px}header img{displ
 main{max-width:1000px;margin:auto;padding:0 16px}
 #next{background:#ffd25e;color:#15104a;border-radius:16px;padding:14px 18px;margin:0 0 16px}#next b{display:block;font-size:20px;line-height:1.3}#next a{color:#15104a}#next ul{margin:8px 0 0;padding-top:8px;border-top:1px solid #15104a55}#next li{margin:4px 0}
 #tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#tiles a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;background:#18124f;border-radius:14px;color:#f1eeff;font-size:15px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none}#tiles a:hover{background:#2a1f80}
+#tiles a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;background:#18124f;border-radius:14px;color:#f1eeff;font-size:15px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none}#tiles a:hover{background:#2a1f80}#tiles a[href="feedback.html"]{background:#ffd25e;color:#15104a}#tiles a[href="feedback.html"] svg{stroke:#15104a}#tiles a[href="feedback.html"]:hover{background:#ffe38c}
 svg{width:26px;height:26px;fill:none;stroke:#5ff0f7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 section{padding:36px 0 0;scroll-margin-top:0}h2{font-size:26px;line-height:1.2;margin:0 0 12px}h2{display:flex;align-items:center;gap:10px}h3{margin:0 0 6px;font-size:19px;color:#5ff0f7}
 ul,ol{margin:0;padding-left:1.3em}li{margin:7px 0}
@@ -33,12 +33,12 @@ dialog{width:min(92vw,420px);border:0;border-radius:18px;padding:20px;background
 </style></head><body>
 <header id="top"><img src="hero.jpg" width="1600" height="900" style="height:auto" alt="Ctrl + Alt + Live"><h1>SBC Youth Camp 青少年营</h1><p>Holiday Inn Resort Batam<br>29 Dec 2026 to 1 Jan 2027</p></header>
 <nav id="dock" aria-label="Main"></nav>
-<main><div id="next"><b>Loading&hellip;</b><span id="f">Meet Tue 29 Dec, 9:30am, Singapore Cruise Centre L1, Sindo Ferry counter.</span></div><nav id="tiles" aria-label="Sections"></nav><div id="m"></div></main><dialog id="bd" aria-labelledby="bt"></dialog>
+<main><div id="next"><b>Loading&hellip;</b><span id="f">Meet Tue 29 Dec, 9:30am, Singapore Cruise Centre L1, Sindo Ferry counter.</span></div><nav id="tiles" aria-label="Sections"><a href="feedback.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4zM8 8h8M8 12h6"/></svg><span>Feedback<br>营会反馈</span></a></nav><div id="m"></div></main><dialog id="bd" aria-labelledby="bt"></dialog>
 <script>
 // All camp details come from the Google Sheet. Ticks stay in this browser.
 var S='1LNwOK5VKZHJ0FV96Fci5bRztbBlakonu5aPv_lPf1J0',K='camp',T='campticks',M=document.getElementById('m');
 var PIC={day:'1jw2oWCp9QDGdcUugfzDe7x7DcO0kbvew',pack:'1UHIVDXWD8pk6bmiuFNSo3axSss5DBNOv',route:'1JeCk_zOdrIXTIyT2XX8rOrIOw0iZe3Ku'};
-var I={home:'M4 11l8-7 8 7v9H4z',go:'M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9',card:'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',pack:'M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2',way:'M12 21s7-6.500 7-12a7 7 0 1 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',dev:'M12 6a5 5 0 0 0-4-2H3v14h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6V4h-5a5 5 0 0 0-4 2zM12 6v15',sch:'M4 6h16v15H4zM4 11h16M8 3v5M16 3v5',virus:'M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 7V3M12 21v-4M7 12H3M21 12h-4M8.500 8.500L5.600 5.600M18.400 18.400l-2.900-2.900M8.500 15.500l-2.900 2.900M18.400 5.600l-2.900 2.900',bingo:'M4 4h16v16H4zM4 9.300h16M4 14.700h16M9.300 4v16M14.700 4v16',room:'M3 19V6M3 16h18v3M21 16v-3a3 3 0 0 0-3-3H3',call:'M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z',info:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8v.01'};
+var I={feedback:'M4 4h16v12H9l-5 4zM8 8h8M8 12h6',home:'M4 11l8-7 8 7v9H4z',go:'M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9',card:'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',pack:'M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2',way:'M12 21s7-6.500 7-12a7 7 0 1 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',dev:'M12 6a5 5 0 0 0-4-2H3v14h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6V4h-5a5 5 0 0 0-4 2zM12 6v15',sch:'M4 6h16v15H4zM4 11h16M8 3v5M16 3v5',virus:'M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 7V3M12 21v-4M7 12H3M21 12h-4M8.500 8.500L5.600 5.600M18.400 18.400l-2.900-2.900M8.500 15.500l-2.900 2.900M18.400 5.600l-2.900 2.900',bingo:'M4 4h16v16H4zM4 9.300h16M4 14.700h16M9.300 4v16M14.700 4v16',room:'M3 19V6M3 16h18v3M21 16v-3a3 3 0 0 0-3-3H3',call:'M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z',info:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8v.01'};
 function ico(k){return'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(I[k]||I.info)+'"/></svg>'}
 function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
@@ -56,7 +56,7 @@ function cat(t){var e=CAT[t.split(' ')[0]];return'<span>'+(e?'<span class="e" ar
 var EV=[[/ferry|jetty/i,'\u26F4\uFE0F'],[/mall/i,'\uD83D\uDECD\uFE0F'],[/breakfast|lunch|dinner/i,'\uD83C\uDF7D\uFE0F'],[/formation|^arrive at sing/i,'\uD83D\uDCCD'],[/holiday inn|check-/i,'\uD83C\uDFE8'],[/internet/i,'\uD83C\uDF10'],[/social/i,'\uD83D\uDCAC'],[/gaming/i,'\uD83C\uDFAE'],[/\bAI\b/,'\uD83E\uDD16'],[/quiet/i,'\uD83D\uDE4F'],[/free roam/i,'\uD83C\uDFD6\uFE0F'],[/team|starter/i,'\uD83E\uDD1D'],[/camp fire/i,'\uD83D\uDD25'],[/countdown/i,'\uD83C\uDF86'],[/zzz/i,'\uD83D\uDE34'],[/opening|closing/i,'\uD83C\uDFAC']];
 function ev(x){for(var i=0;i<EV.length;i++)if(EV[i][0].test(x))return'<span class="e" aria-hidden="true">'+EV[i][1]+'</span> ';return''}
 function group(L){var o=[],q={};L.forEach(function(x){var a=cut(x);if(!q[a[0]]){q[a[0]]=[];o.push(a[0])}q[a[0]].push(x)});return o.map(function(k){return[k,q[k]]})}
-var sched=[],ZH={go:'\u51fa\u53d1\u524d',card:'\u5165\u5883\u5361',pack:'\u884c\u674e',way:'\u8def\u7ebf',sch:'\u65f6\u95f4\u8868',dev:'\u7075\u4fee',virus:'\u75c5\u6bd2\u6e38\u620f',bingo:'\u5bbe\u679c',room:'\u623f\u95f4',call:'\u8054\u7cfb',info:'\u987b\u77e5'};
+var sched=[],ZH={feedback:'营会反馈',go:'\u51fa\u53d1\u524d',card:'\u5165\u5883\u5361',pack:'\u884c\u674e',way:'\u8def\u7ebf',sch:'\u65f6\u95f4\u8868',dev:'\u7075\u4fee',virus:'\u75c5\u6bd2\u6e38\u620f',bingo:'\u5bbe\u679c',room:'\u623f\u95f4',call:'\u8054\u7cfb',info:'\u987b\u77e5'};
 function draw(rows){var by={},rest=[],ticks=get(T,[]),wide=innerWidth>=900,out=[],days=[];
 function tick(x,l){return'<label><input type="checkbox" data-k="'+esc(x)+'"'+(ticks.indexOf(x)>=0?' checked':'')+'><span>'+rich(l)+'</span></label>'}
 function add(id,tile,title,html){out.push([id,tile]);return'<section id="'+id+'"><h2>'+ico(id)+esc(title)+'</h2>'+html+'</section>'}
@@ -84,6 +84,7 @@ if(a){var num=a[2].replace(/\D/g,''),wa=/^65[89]/.test(num),nm=esc(a[1]);return'
 if(b)return'<div class="c call"><span><b>Hotel address</b><br>'+esc(b[1])+'</span><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(b[1])+'">Map</a></div>';return'<div class="c">'+rich(x)+'</div>'}).join('')+'</div>');
 var info=[by['Camp rules'],by.Good].concat(rest).filter(Boolean);
 if(info.length)h+=add('info','Rules & info','Rules & info \u8425\u4f1a\u987b\u77e5','<div class="g">'+info.map(function(b){return'<div class="c"><h3>'+esc(b.t)+'</h3>'+list(b.L,'ul')+'</div>'}).join('')+'</div>');
+out.push(['feedback','Feedback','feedback.html']);
 M.innerHTML=h;document.getElementById('tiles').innerHTML=out.map(function(o){return'<a href="'+(o[2]||'#'+o[0])+'">'+ico(o[0])+'<span>'+esc(o[1])+'<br>'+(ZH[o[0]]||'')+'</span></a>'}).join('');
 document.getElementById('dock').innerHTML=[['top','Home','home'],['pack','Packing'],['sch','Schedule'],['room','Rooms'],['call','Contacts']].map(function(o){return'<a href="#'+o[0]+'">'+ico(o[2]||o[0])+o[1]+'</a>'}).join('');
 news=by.Latest?by.Latest.L:[];now(1);count();bingo();spy();jump();if(document.fonts)document.fonts.ready.then(jump)}
